@@ -14,13 +14,18 @@ This repository is designed to be served by **GitHub Pages**.
 
 ## Page map
 
+The live site is [acousticundergroundrva.com](https://acousticundergroundrva.com/), served from this repository by GitHub Pages.
+
 | URL | Purpose |
 | --- | --- |
-| `index.html` | Landing hub. Two tiles: band site and logo review. |
-| `band.html` | Band website concept (updated homepage). |
-| `logos.html` | Logo review hub. Cards per round. |
-| `logos-all.html` | All 24 concepts on one page with vote/comment buttons. |
-| `AU_logo_concepts_round1.html` … `round5.html` | Original logo concept pages, unchanged. |
+| `index.html` | The band website (home page). |
+| `band_v4.html` | Redirects to the home page, for old preview links. |
+| `404.html` | "Page not found" page for old Wix links. |
+| `robots.txt`, `sitemap.xml` | Tell search engines and AI crawlers what to read. |
+| `llms.txt` | Plain-text band facts for AI assistants. Update it when members or released songs change. |
+| `assets/songs.js` | Song list settings (Google Sheet link and backup list). |
+| `assets/analytics.js` | Google Analytics. Runs only on the real domain. |
+| `concepts.html`, `band.html`, `band_v3.html`, `logos*.html`, `AU_logo_concepts*.html` | Old concept and logo review pages. Hidden from search engines, kept for reference. |
 
 ## Things you need to fill in
 
