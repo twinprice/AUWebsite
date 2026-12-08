@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Acoustic Underground — Concept Site</title>
+<meta name="description" content="Concept website and logo review for Acoustic Underground, a Richmond, Virginia band.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,700;1,9..144,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --bg: #0A0A0C;
+  --bg-2: #14181C;
+  --teal: #28505A;
+  --magenta: #D2285A;
+  --magenta-bright: #E93069;
+  --amber: #DC821E;
+  --amber-bright: #F0A040;
+  --text: #F5F2ED;
+  --text-dim: #A8A096;
+  --text-muted: #6B655E;
+  --border: #22252A;
+  --gradient-sun: linear-gradient(135deg, #DC821E 0%, #E93069 50%, #D2285A 100%);
+  --gradient-glow: radial-gradient(ellipse at 70% 40%, rgba(220,130,30,0.15) 0%, rgba(210,40,90,0.08) 40%, transparent 70%);
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Inter', sans-serif;
+  font-weight: 300;
+  line-height: 1.6;
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.display { font-family: 'Fraunces', serif; font-weight: 400; line-height: 0.95; letter-spacing: -0.02em; }
+.eyebrow {
+  font-family: 'Inter', sans-serif;
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: var(--text-dim);
+}
+h1, h2, h3 { font-family: 'Fraunces', serif; font-weight: 400; letter-spacing: -0.02em; }
+a { color: inherit; text-decoration: none; }
+
+.hero-wrap {
+  position: relative;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 5rem 2rem 3rem;
+  overflow: hidden;
+}
+.hero-wrap::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: var(--gradient-glow);
+  z-index: 0;
+}
+.hero-wrap::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  opacity: 0.04;
+  z-index: 0;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='200' height='200'><filter id='n'><feTurbulence baseFrequency='0.9'/></filter><rect width='200' height='200' filter='url(%23n)'/></svg>");
+  pointer-events: none;
+}
+
+.container {
+  position: relative;
+  z-index: 2;
+  max-width: 1100px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+header.intro {
+  text-align: center;
+  margin-bottom: 4rem;
+}
+header.intro .eyebrow { margin-bottom: 1.25rem; }
+header.intro h1 {
+  font-size: clamp(2.75rem, 7vw, 5.5rem);
+  margin-bottom: 1.25rem;
+}
+header.intro h1 em {
+  font-style: italic;
+  font-weight: 300;
+  background: var(--gradient-sun);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+header.intro p.lede {
+  font-size: 1.1rem;
+  color: var(--text-dim);
+  max-width: 640px;
+  margin: 0 auto;
+}
+
+.tiles {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+}
+.tile {
+  display: block;
+  position: relative;
+  background: var(--bg-2);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 2.5rem 2rem;
+  overflow: hidden;
+  transition: transform 0.25s, border-color 0.25s, box-shadow 0.25s;
+}
+.tile::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: var(--gradient-sun);
+  opacity: 0;
+  transition: opacity 0.3s;
+  z-index: 0;
+}
+.tile > * { position: relative; z-index: 1; }
+.tile:hover {
+  transform: translateY(-4px);
+  border-color: transparent;
+  box-shadow: 0 30px 70px rgba(233,48,105,0.18);
+}
+.tile:hover::before { opacity: 0.08; }
+.tile .kicker {
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: var(--amber-bright);
+  margin-bottom: 1rem;
+}
+.tile h2 {
+  font-size: clamp(1.75rem, 3vw, 2.5rem);
+  margin-bottom: 0.75rem;
+}
+.tile h2 em { font-style: italic; color: var(--magenta-bright); }
+.tile p {
+  color: var(--text-dim);
+  margin-bottom: 1.5rem;
+}
+.tile .arrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--text);
+}
+.tile:hover .arrow { color: var(--amber-bright); }
+
+footer.site {
+  padding: 1.75rem 2rem;
+  border-top: 1px solid var(--border);
+  color: var(--text-muted);
+  font-size: 0.8rem;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  position: relative;
+  z-index: 2;
+}
+footer.site a { color: var(--text-dim); }
+footer.site a:hover { color: var(--amber-bright); }
+
+@media (max-width: 720px) {
+  .tiles { grid-template-columns: 1fr; }
+  .hero-wrap { padding: 4rem 1.25rem 2rem; }
+}
+</style>
+</head>
+<body>
+
+<div class="hero-wrap">
+  <div class="container">
+    <header class="intro">
+      <p class="eyebrow">Acoustic Underground · Concept Preview</p>
+      <h1 class="display">Website and <em>logo</em><br>review hub</h1>
+      <p class="lede">Two working previews for the band. The site rebuild lives on the left. The logo concepts and voting page live on the right. Everything is a work in progress, so send notes.</p>
+    </header>
+
+    <div class="tiles">
+      <a class="tile" href="band.html">
+        <div class="kicker">01 · Site rebuild</div>
+        <h2 class="display">Band <em>website</em></h2>
+        <p>Updated homepage concept. Hero, music, on film, band bios, shows, and contact, built from the current info sheet.</p>
+        <span class="arrow">Preview the site →</span>
+      </a>
+      <a class="tile" href="logos.html">
+        <div class="kicker">02 · Logo review</div>
+        <h2 class="display">Logo <em>concepts</em></h2>
+        <p>Five rounds of logo concepts, plus a combined page where the band can vote and comment on each direction.</p>
+        <span class="arrow">Review the logos →</span>
+      </a>
+    </div>
+  </div>
+</div>
+
+<footer class="site">
+  <div>Concept build · Richmond, Virginia</div>
+  <div>
+    <a href="https://www.acousticundergroundrva.com" target="_blank" rel="noopener">Current live site ↗</a>
+  </div>
+</footer>
+
+</body>
+</html>
